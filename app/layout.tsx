@@ -48,6 +48,12 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           </nav>
         </header>
 
+        <div className="border-b border-amber-200 bg-amber-50 px-4 py-2 text-center text-xs font-medium text-amber-800">
+          This website was built for training purposes only. The content is
+          not verified and may not be accurate &mdash; do not rely on it for
+          actual GKS applications.
+        </div>
+
         <main className="flex-1">{children}</main>
 
         <footer className="border-t border-blue-100 bg-blue-50 px-4 py-4 text-xs text-slate-500">
